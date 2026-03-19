@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: serox-tradings-backend
+    env: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start
+    autoDeploy: true
+    healthCheckPath: /api/health
